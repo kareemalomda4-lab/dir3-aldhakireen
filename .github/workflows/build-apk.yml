@@ -28,9 +28,6 @@ jobs:
   log-accepted-android-sdk-licenses: false
 
 
-
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
-
       - name: Extract project
         run: unzip -q dir3-aldhakireen-new-project.zip -d source
 
